@@ -1,7 +1,7 @@
 {
     "Season": 2026,
-    "Completed_Rounds": 21,
-    "Generated_At": "2026-11-24T14:44:11.211522",
+    "Completed_Rounds": 22,
+    "Generated_At": "2026-11-30T15:17:56.981989",
     "Drivers_Championship": [
         {
             "Driver_Code": "ANT",
@@ -10,16 +10,16 @@
             "Nationality": "Italian",
             "Team_Code": "MER",
             "Team_Name": "Mercedes",
-            "Points": 402,
-            "Wins": 9,
+            "Points": 427,
+            "Wins": 10,
             "Sprint_Wins": 1,
-            "Podiums": 16,
+            "Podiums": 17,
             "Poles": 8,
-            "Fastest_Laps": 8,
+            "Fastest_Laps": 9,
             "DNFs": 1,
             "DNSs": 0,
-            "Races_Entered": 21,
-            "Total_Laps": 1266,
+            "Races_Entered": 22,
+            "Total_Laps": 1323,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -209,10 +209,19 @@
                     "Status": "Finished",
                     "Round_Points": 12,
                     "Cumulative_Points": 402
+                },
+                {
+                    "Race_Id": 22,
+                    "Team_Code": "MER",
+                    "Grid_Position": 2,
+                    "Finish_Position": 1,
+                    "Status": "Finished",
+                    "Round_Points": 25,
+                    "Cumulative_Points": 427
                 }
             ],
-            "Win_Rate": 0.4286,
-            "Podium_Rate": 0.7619,
+            "Win_Rate": 0.4545,
+            "Podium_Rate": 0.7727,
             "Position": 1
         },
         {
@@ -222,7 +231,7 @@
             "Nationality": "Dutch",
             "Team_Code": "RED",
             "Team_Name": "Red Bull Racing",
-            "Points": 304,
+            "Points": 316,
             "Wins": 4,
             "Sprint_Wins": 1,
             "Podiums": 13,
@@ -230,8 +239,8 @@
             "Fastest_Laps": 2,
             "DNFs": 4,
             "DNSs": 0,
-            "Races_Entered": 21,
-            "Total_Laps": 1104,
+            "Races_Entered": 22,
+            "Total_Laps": 1161,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -421,223 +430,20 @@
                     "Status": "Finished",
                     "Round_Points": 25,
                     "Cumulative_Points": 304
+                },
+                {
+                    "Race_Id": 22,
+                    "Team_Code": "RED",
+                    "Grid_Position": 6,
+                    "Finish_Position": 4,
+                    "Status": "Finished",
+                    "Round_Points": 12,
+                    "Cumulative_Points": 316
                 }
             ],
-            "Win_Rate": 0.1905,
-            "Podium_Rate": 0.619,
+            "Win_Rate": 0.1818,
+            "Podium_Rate": 0.5909,
             "Position": 2
-        },
-        {
-            "Driver_Code": "HAM",
-            "Driver_Name": "L. Hamilton",
-            "Driver_Number": 44,
-            "Nationality": "British",
-            "Team_Code": "FER",
-            "Team_Name": "Ferrari",
-            "Points": 267,
-            "Wins": 1,
-            "Sprint_Wins": 0,
-            "Podiums": 7,
-            "Poles": 1,
-            "Fastest_Laps": 2,
-            "DNFs": 1,
-            "DNSs": 0,
-            "Races_Entered": 21,
-            "Total_Laps": 1219,
-            "Results_By_Round": [
-                {
-                    "Race_Id": 1,
-                    "Team_Code": "FER",
-                    "Grid_Position": 7,
-                    "Finish_Position": 4,
-                    "Status": "Finished",
-                    "Round_Points": 12,
-                    "Cumulative_Points": 12
-                },
-                {
-                    "Race_Id": 2,
-                    "Team_Code": "FER",
-                    "Grid_Position": 3,
-                    "Finish_Position": 3,
-                    "Status": "Finished",
-                    "Round_Points": 21,
-                    "Cumulative_Points": 33
-                },
-                {
-                    "Race_Id": 3,
-                    "Team_Code": "FER",
-                    "Grid_Position": 6,
-                    "Finish_Position": 6,
-                    "Status": "Finished",
-                    "Round_Points": 8,
-                    "Cumulative_Points": 41
-                },
-                {
-                    "Race_Id": 4,
-                    "Team_Code": "FER",
-                    "Grid_Position": 6,
-                    "Finish_Position": 6,
-                    "Status": "Finished",
-                    "Round_Points": 10,
-                    "Cumulative_Points": 51
-                },
-                {
-                    "Race_Id": 5,
-                    "Team_Code": "FER",
-                    "Grid_Position": 5,
-                    "Finish_Position": 2,
-                    "Status": "Finished",
-                    "Round_Points": 21,
-                    "Cumulative_Points": 72
-                },
-                {
-                    "Race_Id": 6,
-                    "Team_Code": "FER",
-                    "Grid_Position": 3,
-                    "Finish_Position": 2,
-                    "Status": "Finished",
-                    "Round_Points": 18,
-                    "Cumulative_Points": 90
-                },
-                {
-                    "Race_Id": 7,
-                    "Team_Code": "FER",
-                    "Grid_Position": 2,
-                    "Finish_Position": 1,
-                    "Status": "Finished",
-                    "Round_Points": 25,
-                    "Cumulative_Points": 115
-                },
-                {
-                    "Race_Id": 8,
-                    "Team_Code": "FER",
-                    "Grid_Position": 3,
-                    "Finish_Position": 5,
-                    "Status": "Finished",
-                    "Round_Points": 10,
-                    "Cumulative_Points": 125
-                },
-                {
-                    "Race_Id": 9,
-                    "Team_Code": "FER",
-                    "Grid_Position": 3,
-                    "Finish_Position": 3,
-                    "Status": "Finished",
-                    "Round_Points": 22,
-                    "Cumulative_Points": 147
-                },
-                {
-                    "Race_Id": 10,
-                    "Team_Code": "FER",
-                    "Grid_Position": 5,
-                    "Finish_Position": 4,
-                    "Status": "Finished",
-                    "Round_Points": 12,
-                    "Cumulative_Points": 159
-                },
-                {
-                    "Race_Id": 11,
-                    "Team_Code": "FER",
-                    "Grid_Position": 5,
-                    "Finish_Position": 5,
-                    "Status": "Finished",
-                    "Round_Points": 10,
-                    "Cumulative_Points": 169
-                },
-                {
-                    "Race_Id": 12,
-                    "Team_Code": "FER",
-                    "Grid_Position": 5,
-                    "Finish_Position": 4,
-                    "Status": "Finished",
-                    "Round_Points": 14,
-                    "Cumulative_Points": 183
-                },
-                {
-                    "Race_Id": 13,
-                    "Team_Code": "FER",
-                    "Grid_Position": 4,
-                    "Finish_Position": 6,
-                    "Status": "Finished",
-                    "Round_Points": 8,
-                    "Cumulative_Points": 191
-                },
-                {
-                    "Race_Id": 14,
-                    "Team_Code": "FER",
-                    "Grid_Position": 4,
-                    "Finish_Position": 22,
-                    "Status": "Brakes",
-                    "Round_Points": 0,
-                    "Cumulative_Points": 191
-                },
-                {
-                    "Race_Id": 15,
-                    "Team_Code": "FER",
-                    "Grid_Position": 6,
-                    "Finish_Position": 6,
-                    "Status": "Finished",
-                    "Round_Points": 8,
-                    "Cumulative_Points": 199
-                },
-                {
-                    "Race_Id": 16,
-                    "Team_Code": "FER",
-                    "Grid_Position": 2,
-                    "Finish_Position": 3,
-                    "Status": "Finished",
-                    "Round_Points": 15,
-                    "Cumulative_Points": 214
-                },
-                {
-                    "Race_Id": 17,
-                    "Team_Code": "FER",
-                    "Grid_Position": 3,
-                    "Finish_Position": 6,
-                    "Status": "Finished",
-                    "Round_Points": 15,
-                    "Cumulative_Points": 229
-                },
-                {
-                    "Race_Id": 18,
-                    "Team_Code": "FER",
-                    "Grid_Position": 5,
-                    "Finish_Position": 4,
-                    "Status": "Finished",
-                    "Round_Points": 12,
-                    "Cumulative_Points": 241
-                },
-                {
-                    "Race_Id": 19,
-                    "Team_Code": "FER",
-                    "Grid_Position": 1,
-                    "Finish_Position": 2,
-                    "Status": "Finished",
-                    "Round_Points": 18,
-                    "Cumulative_Points": 259
-                },
-                {
-                    "Race_Id": 20,
-                    "Team_Code": "FER",
-                    "Grid_Position": 20,
-                    "Finish_Position": 9,
-                    "Status": "+1 Lap",
-                    "Round_Points": 2,
-                    "Cumulative_Points": 261
-                },
-                {
-                    "Race_Id": 21,
-                    "Team_Code": "FER",
-                    "Grid_Position": 11,
-                    "Finish_Position": 7,
-                    "Status": "Finished",
-                    "Round_Points": 6,
-                    "Cumulative_Points": 267
-                }
-            ],
-            "Win_Rate": 0.0476,
-            "Podium_Rate": 0.3333,
-            "Position": 3
         },
         {
             "Driver_Code": "RUS",
@@ -646,16 +452,16 @@
             "Nationality": "British",
             "Team_Code": "MER",
             "Team_Name": "Mercedes",
-            "Points": 264,
+            "Points": 282,
             "Wins": 3,
             "Sprint_Wins": 3,
-            "Podiums": 8,
-            "Poles": 5,
+            "Podiums": 9,
+            "Poles": 6,
             "Fastest_Laps": 2,
             "DNFs": 3,
             "DNSs": 0,
-            "Races_Entered": 21,
-            "Total_Laps": 1182,
+            "Races_Entered": 22,
+            "Total_Laps": 1239,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -845,10 +651,240 @@
                     "Status": "Finished",
                     "Round_Points": 2,
                     "Cumulative_Points": 264
+                },
+                {
+                    "Race_Id": 22,
+                    "Team_Code": "MER",
+                    "Grid_Position": 1,
+                    "Finish_Position": 2,
+                    "Status": "Finished",
+                    "Round_Points": 18,
+                    "Cumulative_Points": 282
                 }
             ],
-            "Win_Rate": 0.1429,
-            "Podium_Rate": 0.381,
+            "Win_Rate": 0.1364,
+            "Podium_Rate": 0.4091,
+            "Position": 3
+        },
+        {
+            "Driver_Code": "HAM",
+            "Driver_Name": "L. Hamilton",
+            "Driver_Number": 44,
+            "Nationality": "British",
+            "Team_Code": "FER",
+            "Team_Name": "Ferrari",
+            "Points": 275,
+            "Wins": 1,
+            "Sprint_Wins": 0,
+            "Podiums": 7,
+            "Poles": 1,
+            "Fastest_Laps": 2,
+            "DNFs": 1,
+            "DNSs": 0,
+            "Races_Entered": 22,
+            "Total_Laps": 1276,
+            "Results_By_Round": [
+                {
+                    "Race_Id": 1,
+                    "Team_Code": "FER",
+                    "Grid_Position": 7,
+                    "Finish_Position": 4,
+                    "Status": "Finished",
+                    "Round_Points": 12,
+                    "Cumulative_Points": 12
+                },
+                {
+                    "Race_Id": 2,
+                    "Team_Code": "FER",
+                    "Grid_Position": 3,
+                    "Finish_Position": 3,
+                    "Status": "Finished",
+                    "Round_Points": 21,
+                    "Cumulative_Points": 33
+                },
+                {
+                    "Race_Id": 3,
+                    "Team_Code": "FER",
+                    "Grid_Position": 6,
+                    "Finish_Position": 6,
+                    "Status": "Finished",
+                    "Round_Points": 8,
+                    "Cumulative_Points": 41
+                },
+                {
+                    "Race_Id": 4,
+                    "Team_Code": "FER",
+                    "Grid_Position": 6,
+                    "Finish_Position": 6,
+                    "Status": "Finished",
+                    "Round_Points": 10,
+                    "Cumulative_Points": 51
+                },
+                {
+                    "Race_Id": 5,
+                    "Team_Code": "FER",
+                    "Grid_Position": 5,
+                    "Finish_Position": 2,
+                    "Status": "Finished",
+                    "Round_Points": 21,
+                    "Cumulative_Points": 72
+                },
+                {
+                    "Race_Id": 6,
+                    "Team_Code": "FER",
+                    "Grid_Position": 3,
+                    "Finish_Position": 2,
+                    "Status": "Finished",
+                    "Round_Points": 18,
+                    "Cumulative_Points": 90
+                },
+                {
+                    "Race_Id": 7,
+                    "Team_Code": "FER",
+                    "Grid_Position": 2,
+                    "Finish_Position": 1,
+                    "Status": "Finished",
+                    "Round_Points": 25,
+                    "Cumulative_Points": 115
+                },
+                {
+                    "Race_Id": 8,
+                    "Team_Code": "FER",
+                    "Grid_Position": 3,
+                    "Finish_Position": 5,
+                    "Status": "Finished",
+                    "Round_Points": 10,
+                    "Cumulative_Points": 125
+                },
+                {
+                    "Race_Id": 9,
+                    "Team_Code": "FER",
+                    "Grid_Position": 3,
+                    "Finish_Position": 3,
+                    "Status": "Finished",
+                    "Round_Points": 22,
+                    "Cumulative_Points": 147
+                },
+                {
+                    "Race_Id": 10,
+                    "Team_Code": "FER",
+                    "Grid_Position": 5,
+                    "Finish_Position": 4,
+                    "Status": "Finished",
+                    "Round_Points": 12,
+                    "Cumulative_Points": 159
+                },
+                {
+                    "Race_Id": 11,
+                    "Team_Code": "FER",
+                    "Grid_Position": 5,
+                    "Finish_Position": 5,
+                    "Status": "Finished",
+                    "Round_Points": 10,
+                    "Cumulative_Points": 169
+                },
+                {
+                    "Race_Id": 12,
+                    "Team_Code": "FER",
+                    "Grid_Position": 5,
+                    "Finish_Position": 4,
+                    "Status": "Finished",
+                    "Round_Points": 14,
+                    "Cumulative_Points": 183
+                },
+                {
+                    "Race_Id": 13,
+                    "Team_Code": "FER",
+                    "Grid_Position": 4,
+                    "Finish_Position": 6,
+                    "Status": "Finished",
+                    "Round_Points": 8,
+                    "Cumulative_Points": 191
+                },
+                {
+                    "Race_Id": 14,
+                    "Team_Code": "FER",
+                    "Grid_Position": 4,
+                    "Finish_Position": 22,
+                    "Status": "Brakes",
+                    "Round_Points": 0,
+                    "Cumulative_Points": 191
+                },
+                {
+                    "Race_Id": 15,
+                    "Team_Code": "FER",
+                    "Grid_Position": 6,
+                    "Finish_Position": 6,
+                    "Status": "Finished",
+                    "Round_Points": 8,
+                    "Cumulative_Points": 199
+                },
+                {
+                    "Race_Id": 16,
+                    "Team_Code": "FER",
+                    "Grid_Position": 2,
+                    "Finish_Position": 3,
+                    "Status": "Finished",
+                    "Round_Points": 15,
+                    "Cumulative_Points": 214
+                },
+                {
+                    "Race_Id": 17,
+                    "Team_Code": "FER",
+                    "Grid_Position": 3,
+                    "Finish_Position": 6,
+                    "Status": "Finished",
+                    "Round_Points": 15,
+                    "Cumulative_Points": 229
+                },
+                {
+                    "Race_Id": 18,
+                    "Team_Code": "FER",
+                    "Grid_Position": 5,
+                    "Finish_Position": 4,
+                    "Status": "Finished",
+                    "Round_Points": 12,
+                    "Cumulative_Points": 241
+                },
+                {
+                    "Race_Id": 19,
+                    "Team_Code": "FER",
+                    "Grid_Position": 1,
+                    "Finish_Position": 2,
+                    "Status": "Finished",
+                    "Round_Points": 18,
+                    "Cumulative_Points": 259
+                },
+                {
+                    "Race_Id": 20,
+                    "Team_Code": "FER",
+                    "Grid_Position": 20,
+                    "Finish_Position": 9,
+                    "Status": "+1 Lap",
+                    "Round_Points": 2,
+                    "Cumulative_Points": 261
+                },
+                {
+                    "Race_Id": 21,
+                    "Team_Code": "FER",
+                    "Grid_Position": 11,
+                    "Finish_Position": 7,
+                    "Status": "Finished",
+                    "Round_Points": 6,
+                    "Cumulative_Points": 267
+                },
+                {
+                    "Race_Id": 22,
+                    "Team_Code": "FER",
+                    "Grid_Position": 9,
+                    "Finish_Position": 6,
+                    "Status": "Finished",
+                    "Round_Points": 8,
+                    "Cumulative_Points": 275
+                }
+            ],
+            "Win_Rate": 0.0455,
+            "Podium_Rate": 0.3182,
             "Position": 4
         },
         {
@@ -858,7 +894,7 @@
             "Nationality": "British",
             "Team_Code": "MCL",
             "Team_Name": "McLaren",
-            "Points": 264,
+            "Points": 274,
             "Wins": 3,
             "Sprint_Wins": 1,
             "Podiums": 7,
@@ -866,8 +902,8 @@
             "Fastest_Laps": 2,
             "DNFs": 3,
             "DNSs": 1,
-            "Races_Entered": 20,
-            "Total_Laps": 1134,
+            "Races_Entered": 21,
+            "Total_Laps": 1191,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -1057,10 +1093,19 @@
                     "Status": "Finished",
                     "Round_Points": 18,
                     "Cumulative_Points": 264
+                },
+                {
+                    "Race_Id": 22,
+                    "Team_Code": "MCL",
+                    "Grid_Position": 3,
+                    "Finish_Position": 5,
+                    "Status": "Finished",
+                    "Round_Points": 10,
+                    "Cumulative_Points": 274
                 }
             ],
-            "Win_Rate": 0.15,
-            "Podium_Rate": 0.35,
+            "Win_Rate": 0.1429,
+            "Podium_Rate": 0.3333,
             "Position": 5
         },
         {
@@ -1070,7 +1115,7 @@
             "Nationality": "Monégasque",
             "Team_Code": "FER",
             "Team_Name": "Ferrari",
-            "Points": 250,
+            "Points": 256,
             "Wins": 1,
             "Sprint_Wins": 0,
             "Podiums": 6,
@@ -1078,8 +1123,8 @@
             "Fastest_Laps": 4,
             "DNFs": 3,
             "DNSs": 0,
-            "Races_Entered": 21,
-            "Total_Laps": 1201,
+            "Races_Entered": 22,
+            "Total_Laps": 1258,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -1269,10 +1314,19 @@
                     "Status": "Finished",
                     "Round_Points": 1,
                     "Cumulative_Points": 250
+                },
+                {
+                    "Race_Id": 22,
+                    "Team_Code": "FER",
+                    "Grid_Position": 7,
+                    "Finish_Position": 7,
+                    "Status": "Finished",
+                    "Round_Points": 6,
+                    "Cumulative_Points": 256
                 }
             ],
-            "Win_Rate": 0.0476,
-            "Podium_Rate": 0.2857,
+            "Win_Rate": 0.0455,
+            "Podium_Rate": 0.2727,
             "Position": 6
         },
         {
@@ -1282,16 +1336,16 @@
             "Nationality": "Australian",
             "Team_Code": "MCL",
             "Team_Name": "McLaren",
-            "Points": 167,
+            "Points": 182,
             "Wins": 0,
             "Sprint_Wins": 0,
-            "Podiums": 3,
+            "Podiums": 4,
             "Poles": 0,
             "Fastest_Laps": 0,
             "DNFs": 1,
             "DNSs": 2,
-            "Races_Entered": 19,
-            "Total_Laps": 1140,
+            "Races_Entered": 20,
+            "Total_Laps": 1197,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -1481,10 +1535,19 @@
                     "Status": "Finished",
                     "Round_Points": 15,
                     "Cumulative_Points": 167
+                },
+                {
+                    "Race_Id": 22,
+                    "Team_Code": "MCL",
+                    "Grid_Position": 4,
+                    "Finish_Position": 3,
+                    "Status": "Finished",
+                    "Round_Points": 15,
+                    "Cumulative_Points": 182
                 }
             ],
             "Win_Rate": 0.0,
-            "Podium_Rate": 0.1579,
+            "Podium_Rate": 0.2,
             "Position": 7
         },
         {
@@ -1494,7 +1557,7 @@
             "Nationality": "French",
             "Team_Code": "RED",
             "Team_Name": "Red Bull Racing",
-            "Points": 122,
+            "Points": 126,
             "Wins": 0,
             "Sprint_Wins": 0,
             "Podiums": 3,
@@ -1502,8 +1565,8 @@
             "Fastest_Laps": 0,
             "DNFs": 2,
             "DNSs": 0,
-            "Races_Entered": 18,
-            "Total_Laps": 986,
+            "Races_Entered": 19,
+            "Total_Laps": 1043,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -1666,10 +1729,19 @@
                     "Status": "Finished",
                     "Round_Points": 0,
                     "Cumulative_Points": 122
+                },
+                {
+                    "Race_Id": 22,
+                    "Team_Code": "RED",
+                    "Grid_Position": 5,
+                    "Finish_Position": 8,
+                    "Status": "Finished",
+                    "Round_Points": 4,
+                    "Cumulative_Points": 126
                 }
             ],
             "Win_Rate": 0.0,
-            "Podium_Rate": 0.1667,
+            "Podium_Rate": 0.1579,
             "Position": 8
         },
         {
@@ -1679,7 +1751,7 @@
             "Nationality": "New Zealander",
             "Team_Code": "VRB",
             "Team_Name": "Racing Bulls",
-            "Points": 89,
+            "Points": 91,
             "Wins": 0,
             "Sprint_Wins": 0,
             "Podiums": 0,
@@ -1687,8 +1759,8 @@
             "Fastest_Laps": 1,
             "DNFs": 1,
             "DNSs": 0,
-            "Races_Entered": 21,
-            "Total_Laps": 1215,
+            "Races_Entered": 22,
+            "Total_Laps": 1271,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -1878,6 +1950,15 @@
                     "Status": "Finished",
                     "Round_Points": 0,
                     "Cumulative_Points": 89
+                },
+                {
+                    "Race_Id": 22,
+                    "Team_Code": "VRB",
+                    "Grid_Position": 10,
+                    "Finish_Position": 9,
+                    "Status": "+1 Lap",
+                    "Round_Points": 2,
+                    "Cumulative_Points": 91
                 }
             ],
             "Win_Rate": 0.0,
@@ -1899,8 +1980,8 @@
             "Fastest_Laps": 0,
             "DNFs": 2,
             "DNSs": 0,
-            "Races_Entered": 21,
-            "Total_Laps": 1193,
+            "Races_Entered": 22,
+            "Total_Laps": 1249,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -2090,6 +2171,15 @@
                     "Status": "Finished",
                     "Round_Points": 10,
                     "Cumulative_Points": 52
+                },
+                {
+                    "Race_Id": 22,
+                    "Team_Code": "ALP",
+                    "Grid_Position": 12,
+                    "Finish_Position": 14,
+                    "Status": "+1 Lap",
+                    "Round_Points": 0,
+                    "Cumulative_Points": 52
                 }
             ],
             "Win_Rate": 0.0,
@@ -2109,10 +2199,10 @@
             "Podiums": 0,
             "Poles": 0,
             "Fastest_Laps": 0,
-            "DNFs": 2,
+            "DNFs": 3,
             "DNSs": 1,
-            "Races_Entered": 20,
-            "Total_Laps": 1148,
+            "Races_Entered": 21,
+            "Total_Laps": 1160,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -2302,6 +2392,15 @@
                     "Status": "Spun off",
                     "Round_Points": 0,
                     "Cumulative_Points": 38
+                },
+                {
+                    "Race_Id": 22,
+                    "Team_Code": "VRB",
+                    "Grid_Position": 8,
+                    "Finish_Position": 22,
+                    "Status": "Collision damage",
+                    "Round_Points": 0,
+                    "Cumulative_Points": 38
                 }
             ],
             "Win_Rate": 0.0,
@@ -2323,8 +2422,8 @@
             "Fastest_Laps": 0,
             "DNFs": 3,
             "DNSs": 0,
-            "Races_Entered": 21,
-            "Total_Laps": 1191,
+            "Races_Entered": 22,
+            "Total_Laps": 1247,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -2514,6 +2613,15 @@
                     "Status": "Finished",
                     "Round_Points": 8,
                     "Cumulative_Points": 35
+                },
+                {
+                    "Race_Id": 22,
+                    "Team_Code": "ALP",
+                    "Grid_Position": 14,
+                    "Finish_Position": 13,
+                    "Status": "+1 Lap",
+                    "Round_Points": 0,
+                    "Cumulative_Points": 35
                 }
             ],
             "Win_Rate": 0.0,
@@ -2535,8 +2643,8 @@
             "Fastest_Laps": 0,
             "DNFs": 6,
             "DNSs": 0,
-            "Races_Entered": 21,
-            "Total_Laps": 1046,
+            "Races_Entered": 22,
+            "Total_Laps": 1102,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -2726,6 +2834,15 @@
                     "Status": "Finished",
                     "Round_Points": 0,
                     "Cumulative_Points": 23
+                },
+                {
+                    "Race_Id": 22,
+                    "Team_Code": "HAA",
+                    "Grid_Position": 11,
+                    "Finish_Position": 11,
+                    "Status": "+1 Lap",
+                    "Round_Points": 0,
+                    "Cumulative_Points": 23
                 }
             ],
             "Win_Rate": 0.0,
@@ -2739,7 +2856,7 @@
             "Nationality": "Brazilian",
             "Team_Code": "AUD",
             "Team_Name": "Audi",
-            "Points": 14,
+            "Points": 15,
             "Wins": 0,
             "Sprint_Wins": 0,
             "Podiums": 0,
@@ -2747,8 +2864,8 @@
             "Fastest_Laps": 0,
             "DNFs": 1,
             "DNSs": 1,
-            "Races_Entered": 20,
-            "Total_Laps": 1148,
+            "Races_Entered": 21,
+            "Total_Laps": 1204,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -2938,6 +3055,15 @@
                     "Status": "Finished",
                     "Round_Points": 0,
                     "Cumulative_Points": 14
+                },
+                {
+                    "Race_Id": 22,
+                    "Team_Code": "AUD",
+                    "Grid_Position": 13,
+                    "Finish_Position": 10,
+                    "Status": "+1 Lap",
+                    "Round_Points": 1,
+                    "Cumulative_Points": 15
                 }
             ],
             "Win_Rate": 0.0,
@@ -2959,8 +3085,8 @@
             "Fastest_Laps": 0,
             "DNFs": 3,
             "DNSs": 1,
-            "Races_Entered": 20,
-            "Total_Laps": 1102,
+            "Races_Entered": 21,
+            "Total_Laps": 1158,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -3150,6 +3276,15 @@
                     "Status": "Finished",
                     "Round_Points": 0,
                     "Cumulative_Points": 14
+                },
+                {
+                    "Race_Id": 22,
+                    "Team_Code": "AUD",
+                    "Grid_Position": 15,
+                    "Finish_Position": 12,
+                    "Status": "+1 Lap",
+                    "Round_Points": 0,
+                    "Cumulative_Points": 14
                 }
             ],
             "Win_Rate": 0.0,
@@ -3171,8 +3306,8 @@
             "Fastest_Laps": 0,
             "DNFs": 3,
             "DNSs": 0,
-            "Races_Entered": 21,
-            "Total_Laps": 1186,
+            "Races_Entered": 22,
+            "Total_Laps": 1242,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -3362,6 +3497,15 @@
                     "Status": "Finished",
                     "Round_Points": 4,
                     "Cumulative_Points": 11
+                },
+                {
+                    "Race_Id": 22,
+                    "Team_Code": "WIL",
+                    "Grid_Position": 16,
+                    "Finish_Position": 15,
+                    "Status": "+1 Lap",
+                    "Round_Points": 0,
+                    "Cumulative_Points": 11
                 }
             ],
             "Win_Rate": 0.0,
@@ -3381,10 +3525,10 @@
             "Podiums": 0,
             "Poles": 0,
             "Fastest_Laps": 0,
-            "DNFs": 8,
+            "DNFs": 9,
             "DNSs": 0,
-            "Races_Entered": 21,
-            "Total_Laps": 993,
+            "Races_Entered": 22,
+            "Total_Laps": 1027,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -3572,6 +3716,15 @@
                     "Grid_Position": 18,
                     "Finish_Position": 19,
                     "Status": "Engine",
+                    "Round_Points": 0,
+                    "Cumulative_Points": 7
+                },
+                {
+                    "Race_Id": 22,
+                    "Team_Code": "AST",
+                    "Grid_Position": 19,
+                    "Finish_Position": 20,
+                    "Status": "Battery",
                     "Round_Points": 0,
                     "Cumulative_Points": 7
                 }
@@ -3780,8 +3933,8 @@
             "Fastest_Laps": 0,
             "DNFs": 7,
             "DNSs": 2,
-            "Races_Entered": 19,
-            "Total_Laps": 1032,
+            "Races_Entered": 20,
+            "Total_Laps": 1087,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -3971,6 +4124,15 @@
                     "Status": "Did not start",
                     "Round_Points": 0,
                     "Cumulative_Points": 5
+                },
+                {
+                    "Race_Id": 22,
+                    "Team_Code": "WIL",
+                    "Grid_Position": 17,
+                    "Finish_Position": 17,
+                    "Status": "+2 Laps",
+                    "Round_Points": 0,
+                    "Cumulative_Points": 5
                 }
             ],
             "Win_Rate": 0.0,
@@ -4074,8 +4236,8 @@
             "Fastest_Laps": 0,
             "DNFs": 10,
             "DNSs": 1,
-            "Races_Entered": 20,
-            "Total_Laps": 802,
+            "Races_Entered": 21,
+            "Total_Laps": 856,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -4265,6 +4427,15 @@
                     "Status": "Finished",
                     "Round_Points": 0,
                     "Cumulative_Points": 0
+                },
+                {
+                    "Race_Id": 22,
+                    "Team_Code": "CAD",
+                    "Grid_Position": 21,
+                    "Finish_Position": 19,
+                    "Status": "+3 Laps",
+                    "Round_Points": 0,
+                    "Cumulative_Points": 0
                 }
             ],
             "Win_Rate": 0.0,
@@ -4286,8 +4457,8 @@
             "Fastest_Laps": 0,
             "DNFs": 0,
             "DNSs": 0,
-            "Races_Entered": 2,
-            "Total_Laps": 119,
+            "Races_Entered": 3,
+            "Total_Laps": 175,
             "Results_By_Round": [
                 {
                     "Race_Id": 20,
@@ -4304,6 +4475,15 @@
                     "Grid_Position": 15,
                     "Finish_Position": 16,
                     "Status": "Finished",
+                    "Round_Points": 0,
+                    "Cumulative_Points": 0
+                },
+                {
+                    "Race_Id": 22,
+                    "Team_Code": "HAA",
+                    "Grid_Position": 18,
+                    "Finish_Position": 16,
+                    "Status": "+1 Lap",
                     "Round_Points": 0,
                     "Cumulative_Points": 0
                 }
@@ -4327,8 +4507,8 @@
             "Fastest_Laps": 0,
             "DNFs": 6,
             "DNSs": 0,
-            "Races_Entered": 21,
-            "Total_Laps": 1047,
+            "Races_Entered": 22,
+            "Total_Laps": 1102,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -4518,6 +4698,15 @@
                     "Status": "Collision",
                     "Round_Points": 0,
                     "Cumulative_Points": 0
+                },
+                {
+                    "Race_Id": 22,
+                    "Team_Code": "CAD",
+                    "Grid_Position": 22,
+                    "Finish_Position": 18,
+                    "Status": "+2 Laps",
+                    "Round_Points": 0,
+                    "Cumulative_Points": 0
                 }
             ],
             "Win_Rate": 0.0,
@@ -4537,10 +4726,10 @@
             "Podiums": 0,
             "Poles": 0,
             "Fastest_Laps": 0,
-            "DNFs": 14,
+            "DNFs": 15,
             "DNSs": 0,
-            "Races_Entered": 21,
-            "Total_Laps": 774,
+            "Races_Entered": 22,
+            "Total_Laps": 799,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -4730,6 +4919,15 @@
                     "Status": "Finished",
                     "Round_Points": 0,
                     "Cumulative_Points": 0
+                },
+                {
+                    "Race_Id": 22,
+                    "Team_Code": "AST",
+                    "Grid_Position": 20,
+                    "Finish_Position": 21,
+                    "Status": "Injury",
+                    "Round_Points": 0,
+                    "Cumulative_Points": 0
                 }
             ],
             "Win_Rate": 0.0,
@@ -4741,13 +4939,13 @@
         {
             "Team_Code": "MER",
             "Team_Name": "Mercedes",
-            "Points": 666,
-            "Wins": 12,
+            "Points": 709,
+            "Wins": 13,
             "Sprint_Wins": 4,
-            "Podiums": 24,
-            "Poles": 13,
-            "Fastest_Laps": 10,
-            "Total_Laps": 2448,
+            "Podiums": 26,
+            "Poles": 14,
+            "Fastest_Laps": 11,
+            "Total_Laps": 2562,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -4874,6 +5072,12 @@
                     "Best_Finish": 4,
                     "Round_Points": 14,
                     "Cumulative_Points": 666
+                },
+                {
+                    "Race_Id": 22,
+                    "Best_Finish": 1,
+                    "Round_Points": 43,
+                    "Cumulative_Points": 709
                 }
             ],
             "Position": 1
@@ -4881,13 +5085,13 @@
         {
             "Team_Code": "FER",
             "Team_Name": "Ferrari",
-            "Points": 517,
+            "Points": 531,
             "Wins": 2,
             "Sprint_Wins": 0,
             "Podiums": 13,
             "Poles": 1,
             "Fastest_Laps": 6,
-            "Total_Laps": 2420,
+            "Total_Laps": 2534,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -5014,6 +5218,12 @@
                     "Best_Finish": 7,
                     "Round_Points": 7,
                     "Cumulative_Points": 517
+                },
+                {
+                    "Race_Id": 22,
+                    "Best_Finish": 6,
+                    "Round_Points": 14,
+                    "Cumulative_Points": 531
                 }
             ],
             "Position": 2
@@ -5021,13 +5231,13 @@
         {
             "Team_Code": "RED",
             "Team_Name": "Red Bull Racing",
-            "Points": 440,
+            "Points": 456,
             "Wins": 4,
             "Sprint_Wins": 1,
             "Podiums": 16,
             "Poles": 2,
             "Fastest_Laps": 2,
-            "Total_Laps": 2272,
+            "Total_Laps": 2386,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -5154,6 +5364,12 @@
                     "Best_Finish": 1,
                     "Round_Points": 25,
                     "Cumulative_Points": 440
+                },
+                {
+                    "Race_Id": 22,
+                    "Best_Finish": 4,
+                    "Round_Points": 16,
+                    "Cumulative_Points": 456
                 }
             ],
             "Position": 3
@@ -5161,13 +5377,13 @@
         {
             "Team_Code": "MCL",
             "Team_Name": "McLaren",
-            "Points": 431,
+            "Points": 456,
             "Wins": 3,
             "Sprint_Wins": 1,
-            "Podiums": 10,
+            "Podiums": 11,
             "Poles": 4,
             "Fastest_Laps": 2,
-            "Total_Laps": 2274,
+            "Total_Laps": 2388,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -5294,6 +5510,12 @@
                     "Best_Finish": 2,
                     "Round_Points": 33,
                     "Cumulative_Points": 431
+                },
+                {
+                    "Race_Id": 22,
+                    "Best_Finish": 3,
+                    "Round_Points": 25,
+                    "Cumulative_Points": 456
                 }
             ],
             "Position": 4
@@ -5301,13 +5523,13 @@
         {
             "Team_Code": "VRB",
             "Team_Name": "Racing Bulls",
-            "Points": 114,
+            "Points": 116,
             "Wins": 0,
             "Sprint_Wins": 0,
             "Podiums": 0,
             "Poles": 0,
             "Fastest_Laps": 1,
-            "Total_Laps": 2361,
+            "Total_Laps": 2429,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -5434,6 +5656,12 @@
                     "Best_Finish": 14,
                     "Round_Points": 0,
                     "Cumulative_Points": 114
+                },
+                {
+                    "Race_Id": 22,
+                    "Best_Finish": 9,
+                    "Round_Points": 2,
+                    "Cumulative_Points": 116
                 }
             ],
             "Position": 5
@@ -5447,7 +5675,7 @@
             "Podiums": 0,
             "Poles": 1,
             "Fastest_Laps": 0,
-            "Total_Laps": 2384,
+            "Total_Laps": 2496,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -5574,6 +5802,12 @@
                     "Best_Finish": 5,
                     "Round_Points": 18,
                     "Cumulative_Points": 87
+                },
+                {
+                    "Race_Id": 22,
+                    "Best_Finish": 13,
+                    "Round_Points": 0,
+                    "Cumulative_Points": 87
                 }
             ],
             "Position": 6
@@ -5587,7 +5821,7 @@
             "Podiums": 0,
             "Poles": 0,
             "Fastest_Laps": 0,
-            "Total_Laps": 2280,
+            "Total_Laps": 2392,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -5714,6 +5948,12 @@
                     "Best_Finish": 13,
                     "Round_Points": 0,
                     "Cumulative_Points": 31
+                },
+                {
+                    "Race_Id": 22,
+                    "Best_Finish": 11,
+                    "Round_Points": 0,
+                    "Cumulative_Points": 31
                 }
             ],
             "Position": 7
@@ -5721,13 +5961,13 @@
         {
             "Team_Code": "AUD",
             "Team_Name": "Audi",
-            "Points": 28,
+            "Points": 29,
             "Wins": 0,
             "Sprint_Wins": 0,
             "Podiums": 0,
             "Poles": 0,
             "Fastest_Laps": 0,
-            "Total_Laps": 2250,
+            "Total_Laps": 2362,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -5854,6 +6094,12 @@
                     "Best_Finish": 11,
                     "Round_Points": 0,
                     "Cumulative_Points": 28
+                },
+                {
+                    "Race_Id": 22,
+                    "Best_Finish": 10,
+                    "Round_Points": 1,
+                    "Cumulative_Points": 29
                 }
             ],
             "Position": 8
@@ -5867,7 +6113,7 @@
             "Podiums": 0,
             "Poles": 0,
             "Fastest_Laps": 0,
-            "Total_Laps": 2218,
+            "Total_Laps": 2329,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -5994,6 +6240,12 @@
                     "Best_Finish": 8,
                     "Round_Points": 4,
                     "Cumulative_Points": 16
+                },
+                {
+                    "Race_Id": 22,
+                    "Best_Finish": 15,
+                    "Round_Points": 0,
+                    "Cumulative_Points": 16
                 }
             ],
             "Position": 9
@@ -6007,7 +6259,7 @@
             "Podiums": 0,
             "Poles": 0,
             "Fastest_Laps": 0,
-            "Total_Laps": 1767,
+            "Total_Laps": 1826,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -6134,6 +6386,12 @@
                     "Best_Finish": 17,
                     "Round_Points": 0,
                     "Cumulative_Points": 7
+                },
+                {
+                    "Race_Id": 22,
+                    "Best_Finish": 20,
+                    "Round_Points": 0,
+                    "Cumulative_Points": 7
                 }
             ],
             "Position": 10
@@ -6147,7 +6405,7 @@
             "Podiums": 0,
             "Poles": 0,
             "Fastest_Laps": 0,
-            "Total_Laps": 1849,
+            "Total_Laps": 1958,
             "Results_By_Round": [
                 {
                     "Race_Id": 1,
@@ -6271,6 +6529,12 @@
                 },
                 {
                     "Race_Id": 21,
+                    "Best_Finish": 18,
+                    "Round_Points": 0,
+                    "Cumulative_Points": 0
+                },
+                {
+                    "Race_Id": 22,
                     "Best_Finish": 18,
                     "Round_Points": 0,
                     "Cumulative_Points": 0

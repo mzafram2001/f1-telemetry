@@ -1,9 +1,9 @@
 {
-    "Generated_At": "2026-11-24T14:44:11.978032",
+    "Generated_At": "2026-11-30T15:17:57.551373",
     "Seasons": [
         {
             "Season": 2026,
-            "Completed_Rounds": 21,
+            "Completed_Rounds": 22,
             "Standings_Path": "data/2026/standings.json",
             "Rounds": [
                 {
@@ -913,6 +913,49 @@
                         "Driver_Code": "VER",
                         "Driver_Name": "M. Verstappen",
                         "Percentage": 26.73
+                    }
+                },
+                {
+                    "Id": "2026_22",
+                    "Race_Id": 22,
+                    "Event_Name": "Qatar Grand Prix",
+                    "Is_Sprint": false,
+                    "Circuit": {
+                        "Id": "lusail",
+                        "Full_Name": "Lusail International Circuit",
+                        "City": "Lusail",
+                        "Country_Code": "QAT",
+                        "Country_Name": "Qatar",
+                        "Type": "RACE",
+                        "Direction": "CLOCKWISE",
+                        "Length_Km": 5.419,
+                        "Turns": 16,
+                        "Scheduled_Laps": 57,
+                        "Race_Distance_Km": 308.611,
+                        "Svg_Path": "src/circuits/lusail.svg"
+                    },
+                    "Start_Times": {
+                        "Qualifying": "2026-11-28T18:00:00Z",
+                        "Sprint_Qualifying": null,
+                        "Sprint": null,
+                        "Race": "2026-11-29T16:00:00Z"
+                    },
+                    "Sessions": [
+                        "qualifying",
+                        "race"
+                    ],
+                    "Winner_Code": "ANT",
+                    "Podium_Codes": [
+                        "ANT",
+                        "RUS",
+                        "PIA"
+                    ],
+                    "Pole_Code": "RUS",
+                    "Fastest_Lap_Code": "ANT",
+                    "Driver_Of_The_Day": {
+                        "Driver_Code": "PIA",
+                        "Driver_Name": "O. Piastri",
+                        "Percentage": 19.11
                     }
                 }
             ]
