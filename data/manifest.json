@@ -1,9 +1,9 @@
 {
-    "Generated_At": "2026-12-01T22:27:46.557205",
+    "Generated_At": "2026-12-07T15:07:06.730496",
     "Seasons": [
         {
             "Season": 2026,
-            "Completed_Rounds": 22,
+            "Completed_Rounds": 23,
             "Standings_Path": "data/2026/standings.json",
             "Rounds": [
                 {
@@ -956,6 +956,49 @@
                         "Driver_Code": "PIA",
                         "Driver_Name": "O. Piastri",
                         "Percentage": 19.11
+                    }
+                },
+                {
+                    "Id": "2026_23",
+                    "Race_Id": 23,
+                    "Event_Name": "Abu Dhabi Grand Prix",
+                    "Is_Sprint": false,
+                    "Circuit": {
+                        "Id": "yas-marina",
+                        "Full_Name": "Yas Marina Circuit",
+                        "City": "Abu Dhabi",
+                        "Country_Code": "ARE",
+                        "Country_Name": "United Arab Emirates",
+                        "Type": "RACE",
+                        "Direction": "ANTI_CLOCKWISE",
+                        "Length_Km": 5.281,
+                        "Turns": 16,
+                        "Scheduled_Laps": 58,
+                        "Race_Distance_Km": 306.183,
+                        "Svg_Path": "src/circuits/yas-marina.svg"
+                    },
+                    "Start_Times": {
+                        "Qualifying": "2026-12-05T14:00:00Z",
+                        "Sprint_Qualifying": null,
+                        "Sprint": null,
+                        "Race": "2026-12-06T13:00:00Z"
+                    },
+                    "Sessions": [
+                        "qualifying",
+                        "race"
+                    ],
+                    "Winner_Code": "VER",
+                    "Podium_Codes": [
+                        "VER",
+                        "PIA",
+                        "ANT"
+                    ],
+                    "Pole_Code": "HAD",
+                    "Fastest_Lap_Code": "VER",
+                    "Driver_Of_The_Day": {
+                        "Driver_Code": "VER",
+                        "Driver_Name": "M. Verstappen",
+                        "Percentage": 26.6
                     }
                 }
             ]

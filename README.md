@@ -100,52 +100,52 @@ Each session file (`data/{season}/round_{id}/{qualifying|sprint|race}.json`) fol
 
 <!-- SEASONS_SUMMARY_START -->
 <details open>
-<summary><b>🏎️ 2026 Season — Round 22 · Qatar Grand Prix (Race)</b> <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/circuits/lusail.svg' width='28' height='20' align='center'></summary>
+<summary><b>🏎️ 2026 Season — Round 23 · Abu Dhabi Grand Prix (Race)</b> <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/circuits/yas-marina.svg' width='28' height='20' align='center'></summary>
 
-> 🌡️ Air 25.1°C · 🛣️ Track 28.5°C · 💧 59% · ☀️ Dry
+> 🌡️ Air 26.1°C · 🛣️ Track 30.1°C · 💧 68% · ☀️ Dry
 
 #### 👤 Race Telemetry — Drivers
 
 | Pos | Driver | Fastest lap | Avg pace | Top speed | Stops | Strategy |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| P1 | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/ant-mer-2026.svg' width='44' height='32' align='center'> | 1:25.407 | 1:27.289 | 323 km/h | 2 | M → H → H |
-| P2 | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/rus-mer-2026.svg' width='44' height='32' align='center'> | 1:26.444 | 1:27.823 | 345 km/h | 2 | M → H → H |
-| P3 | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/pia-mcl-2026.svg' width='44' height='32' align='center'> | 1:26.533 | 1:27.975 | 318 km/h | 2 | M → H → M |
-| P4 | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/ver-red-2026.svg' width='44' height='32' align='center'> | 1:26.142 | 1:28.003 | 341 km/h | 2 | M → H → H |
-| P5 | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/nor-mcl-2026.svg' width='44' height='32' align='center'> | 1:26.171 | 1:28.106 | 330 km/h | 2 | M → H → M |
-| P6 | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/ham-fer-2026.svg' width='44' height='32' align='center'> | 1:26.693 | 1:28.368 | 324 km/h | 2 | M → H → H |
-| P7 | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/lec-fer-2026.svg' width='44' height='32' align='center'> | 1:26.471 | 1:28.073 | 330 km/h | 2 | M → H → H |
-| P8 | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/had-red-2026.svg' width='44' height='32' align='center'> | 1:26.406 | 1:28.092 | 335 km/h | 2 | M → H → H |
-| P9 *(+1L)* | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/law-vrb-2026.svg' width='44' height='32' align='center'> | 1:27.296 | 1:29.259 | 325 km/h | 2 | M → H → H |
-| P10 *(+1L)* | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/bor-aud-2026.svg' width='44' height='32' align='center'> | 1:27.928 | 1:29.340 | 331 km/h | 2 | M → H → M |
-| P11 *(+1L)* | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/bea-haa-2026.svg' width='44' height='32' align='center'> | 1:27.744 | 1:29.377 | 325 km/h | 2 | M → M → H |
-| P12 *(+1L)* | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/hul-aud-2026.svg' width='44' height='32' align='center'> | 1:27.533 | 1:29.536 | 334 km/h | 2 | M → H → M |
-| P13 *(+1L)* | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/col-alp-2026.svg' width='44' height='32' align='center'> | 1:26.722 | 1:29.525 | 338 km/h | 2 | H → H → M |
-| P14 *(+1L)* | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/gas-alp-2026.svg' width='44' height='32' align='center'> | 1:27.292 | 1:29.485 | 327 km/h | 2 | M → H → H |
-| P15 *(+1L)* | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/sai-wil-2026.svg' width='44' height='32' align='center'> | 1:28.539 | 1:30.142 | 320 km/h | 2 | M → H → H |
-| P16 *(+1L)* | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/cam-haa-2026.svg' width='44' height='32' align='center'> | 1:27.596 | 1:30.273 | 326 km/h | 2 | M → H → M |
-| P17 *(+2L)* | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/alb-wil-2026.svg' width='44' height='32' align='center'> | 1:28.498 | 1:30.395 | 333 km/h | 2 | M → H → H |
-| P18 *(+2L)* | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/per-cad-2026.svg' width='44' height='32' align='center'> | 1:28.557 | 1:31.576 | 325 km/h | 2 | H → H → M |
-| P19 *(+3L)* | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/bot-cad-2026.svg' width='44' height='32' align='center'> | 1:30.563 | 1:32.131 | 326 km/h | 2 | M → H → H |
-| P20 *(DNF)* | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/alo-ast-2026.svg' width='44' height='32' align='center'> | 1:29.309 | 1:30.857 | 331 km/h | 1 | M → M |
-| P21 *(DNF)* | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/str-ast-2026.svg' width='44' height='32' align='center'> | 1:30.214 | 1:32.697 | 318 km/h | 2 | M → M → H |
-| P22 *(DNF)* | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/lin-vrb-2026.svg' width='44' height='32' align='center'> | 1:30.561 | 1:31.303 | 345 km/h | 0 | M |
+| P1 | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/ver-red-2026.svg' width='44' height='32' align='center'> | 1:27.335 | 1:29.296 | 321 km/h | 2 | S → M → S |
+| P2 | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/pia-mcl-2026.svg' width='44' height='32' align='center'> | 1:28.070 | 1:29.623 | 322 km/h | 1 | S → M |
+| P3 | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/ant-mer-2026.svg' width='44' height='32' align='center'> | 1:28.226 | 1:29.224 | 332 km/h | 2 | S → M → S |
+| P4 | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/rus-mer-2026.svg' width='44' height='32' align='center'> | 1:27.850 | 1:29.426 | 326 km/h | 2 | S → M → S |
+| P5 | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/nor-mcl-2026.svg' width='44' height='32' align='center'> | 1:27.949 | 1:29.633 | 334 km/h | 1 | S → M |
+| P6 | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/ham-fer-2026.svg' width='44' height='32' align='center'> | 1:27.508 | 1:29.496 | 332 km/h | 2 | S → M → S |
+| P7 | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/lec-fer-2026.svg' width='44' height='32' align='center'> | 1:27.970 | 1:29.513 | 315 km/h | 2 | S → M → S |
+| P8 | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/had-red-2026.svg' width='44' height='32' align='center'> | 1:28.109 | 1:29.738 | 317 km/h | 2 | S → M → S |
+| P9 | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/gas-alp-2026.svg' width='44' height='32' align='center'> | 1:30.027 | 1:30.628 | 326 km/h | 1 | S → M |
+| P10 | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/bea-haa-2026.svg' width='44' height='32' align='center'> | 1:28.953 | 1:30.404 | 316 km/h | 2 | S → M → S |
+| P11 | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/col-alp-2026.svg' width='44' height='32' align='center'> | 1:28.587 | 1:30.479 | 331 km/h | 2 | M → H → S |
+| P12 | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/hul-aud-2026.svg' width='44' height='32' align='center'> | 1:28.816 | 1:30.487 | 309 km/h | 2 | S → M → S |
+| P13 | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/law-vrb-2026.svg' width='44' height='32' align='center'> | 1:29.659 | 1:30.771 | 334 km/h | 1 | S → M |
+| P14 *(+1L)* | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/sai-wil-2026.svg' width='44' height='32' align='center'> | 1:29.357 | 1:31.156 | 324 km/h | 2 | S → M → S |
+| P15 *(+1L)* | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/cam-haa-2026.svg' width='44' height='32' align='center'> | 1:28.799 | 1:30.889 | 322 km/h | 2 | S → M → S |
+| P16 *(+1L)* | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/alo-ast-2026.svg' width='44' height='32' align='center'> | 1:29.172 | 1:31.201 | 309 km/h | 2 | S → M → S |
+| P17 *(+1L)* | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/alb-wil-2026.svg' width='44' height='32' align='center'> | 1:28.532 | 1:30.951 | 326 km/h | 2 | M → S → S |
+| P18 *(+1L)* | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/str-ast-2026.svg' width='44' height='32' align='center'> | 1:29.479 | 1:31.357 | 309 km/h | 2 | S → M → S |
+| P19 *(+2L)* | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/per-cad-2026.svg' width='44' height='32' align='center'> | 1:30.157 | 1:32.426 | 317 km/h | 2 | M → S → S |
+| P20 *(DNF)* | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/bor-aud-2026.svg' width='44' height='32' align='center'> | 1:29.754 | 1:31.137 | 317 km/h | 2 | S → M → S |
+| P21 *(DNF)* | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/bot-cad-2026.svg' width='44' height='32' align='center'> | 1:31.568 | 1:33.290 | 318 km/h | 0 | M |
+| P22 *(DNF)* | <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/drivers/lin-vrb-2026.svg' width='44' height='32' align='center'> | — | — | 289 km/h | 0 | S |
 
 #### 🏢 Race Telemetry — Constructors
 
 | Team | Avg pace | Top speed | Avg pit lane | Laps |
 | :--- | :--- | :--- | :--- | :--- |
-| <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/constructors/mer-2026.svg' width='44' height='32' align='center'> | 1:27.556 | 345 km/h | 31.75s | 114 |
-| <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/constructors/mcl-2026.svg' width='44' height='32' align='center'> | 1:28.040 | 330 km/h | 28.14s | 114 |
-| <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/constructors/red-2026.svg' width='44' height='32' align='center'> | 1:28.047 | 341 km/h | 32.17s | 114 |
-| <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/constructors/fer-2026.svg' width='44' height='32' align='center'> | 1:28.220 | 330 km/h | 30.78s | 114 |
-| <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/constructors/vrb-2026.svg' width='44' height='32' align='center'> | 1:30.281 | 345 km/h | 28.44s | 68 |
-| <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/constructors/aud-2026.svg' width='44' height='32' align='center'> | 1:29.438 | 334 km/h | 28.64s | 112 |
-| <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/constructors/haa-2026.svg' width='44' height='32' align='center'> | 1:29.825 | 326 km/h | 29.60s | 112 |
-| <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/constructors/alp-2026.svg' width='44' height='32' align='center'> | 1:29.505 | 338 km/h | 30.35s | 112 |
-| <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/constructors/wil-2026.svg' width='44' height='32' align='center'> | 1:30.268 | 333 km/h | 31.18s | 111 |
-| <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/constructors/cad-2026.svg' width='44' height='32' align='center'> | 1:31.853 | 326 km/h | 29.90s | 109 |
-| <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/constructors/ast-2026.svg' width='44' height='32' align='center'> | 1:31.777 | 331 km/h | 43.63s | 59 |
+| <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/constructors/red-2026.svg' width='44' height='32' align='center'> | 1:29.517 | 321 km/h | 21.86s | 116 |
+| <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/constructors/mcl-2026.svg' width='44' height='32' align='center'> | 1:29.628 | 334 km/h | 21.21s | 116 |
+| <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/constructors/mer-2026.svg' width='44' height='32' align='center'> | 1:29.325 | 332 km/h | 21.93s | 116 |
+| <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/constructors/fer-2026.svg' width='44' height='32' align='center'> | 1:29.505 | 332 km/h | 21.58s | 116 |
+| <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/constructors/alp-2026.svg' width='44' height='32' align='center'> | 1:30.553 | 331 km/h | 25.07s | 116 |
+| <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/constructors/haa-2026.svg' width='44' height='32' align='center'> | 1:30.647 | 322 km/h | 22.43s | 115 |
+| <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/constructors/aud-2026.svg' width='44' height='32' align='center'> | 1:30.812 | 317 km/h | 22.05s | 94 |
+| <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/constructors/vrb-2026.svg' width='44' height='32' align='center'> | 1:30.771 | 334 km/h | 21.62s | 58 |
+| <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/constructors/wil-2026.svg' width='44' height='32' align='center'> | 1:31.053 | 326 km/h | 23.59s | 114 |
+| <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/constructors/ast-2026.svg' width='44' height='32' align='center'> | 1:31.279 | 309 km/h | 23.79s | 114 |
+| <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/constructors/cad-2026.svg' width='44' height='32' align='center'> | 1:32.858 | 318 km/h | 22.18s | 79 |
 
 </details>
 
@@ -188,4 +188,4 @@ print(df_trace.head())
 >
 > ☕ If this dataset saves you time in your analysis, you can also [buy me a coffee on Ko-fi](https://ko-fi.com/mzm0102).
 <br>
-<!-- LAST_CHECKED_START -->Last checked: 2026-12-01<!-- LAST_CHECKED_END -->
+<!-- LAST_CHECKED_START -->Last checked: 2026-12-07<!-- LAST_CHECKED_END -->
