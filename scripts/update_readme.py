@@ -1,7 +1,7 @@
 import json
 import re
 from datetime import datetime
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 
 from meta_utils import ASSETS_BASE_URL
 
@@ -74,6 +74,37 @@ def format_position(driver, winner_laps=0):
     return f"{pos_str} *(DNF)*" if pos is not None else "*(DNF)*"
 
 
+def build_circuit_img(circuit_svg, width=56, height=40):
+    """Genera el HTML del circuito adaptado a modo claro/oscuro usando ASSETS_BASE_URL."""
+    if not circuit_svg:
+        return ""
+
+    norm_path = PurePosixPath(circuit_svg.replace("\\", "/").lstrip("/"))
+    filename = norm_path.name
+    parent = norm_path.parent
+
+    # Si Svg_Path ya incluye black-outline o white-outline, subimos un nivel
+    if parent.name in ("black-outline", "white-outline"):
+        base_dir = parent.parent
+    else:
+        base_dir = parent
+
+    base_url = ASSETS_BASE_URL.rstrip("/")
+    black_rel = (base_dir / "black-outline" / filename).as_posix()
+    white_rel = (base_dir / "white-outline" / filename).as_posix()
+
+    black_url = f"{base_url}/{black_rel}"
+    white_url = f"{base_url}/{white_rel}"
+
+    return (
+        f" <picture>"
+        f"<source media='(prefers-color-scheme: dark)' srcset='{white_url}'>"
+        f"<source media='(prefers-color-scheme: light)' srcset='{black_url}'>"
+        f"<img src='{black_url}' width='{width}' height='{height}' align='center'>"
+        f"</picture>"
+    )
+
+
 def get_latest_race_file():
     """Devuelve la ruta al race.json más reciente de todo el repositorio."""
     seasons = sorted(
@@ -109,10 +140,7 @@ def generate_race_markdown(race_json_path):
     winner_laps = max((d.get("Laps_Completed") or 0 for d in drivers), default=0)
 
     event_suffix = f" · {event_name}" if event_name else ""
-    circuit_img = ""
-    if circuit_svg:
-        circuit_url = f"{ASSETS_BASE_URL}/{circuit_svg}"
-        circuit_img = f" <img src='{circuit_url}' width='28' height='20' align='center'>"
+    circuit_img = build_circuit_img(circuit_svg, width=56, height=40)
 
     # Línea de meteorología
     weather_parts = []
