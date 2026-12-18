@@ -100,7 +100,7 @@ Each session file (`data/{season}/round_{id}/{qualifying|sprint|race}.json`) fol
 
 <!-- SEASONS_SUMMARY_START -->
 <details open>
-<summary><b>🏎️ 2026 Season — Round 23 · Abu Dhabi Grand Prix (Race)</b> <img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/circuits/yas-marina.svg' width='28' height='20' align='center'></summary>
+<summary><b>🏎️ 2026 Season — Round 23 · Abu Dhabi Grand Prix (Race)</b> <picture><source media='(prefers-color-scheme: dark)' srcset='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/circuits/white-outline/yas-marina.svg'><source media='(prefers-color-scheme: light)' srcset='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/circuits/black-outline/yas-marina.svg'><img src='https://raw.githubusercontent.com/mzafram2001/f1-fantasy/main/src/circuits/black-outline/yas-marina.svg' width='56' height='40' align='center'></picture></summary>
 
 > 🌡️ Air 26.1°C · 🛣️ Track 30.1°C · 💧 68% · ☀️ Dry
 
@@ -188,4 +188,4 @@ print(df_trace.head())
 >
 > ☕ If this dataset saves you time in your analysis, you can also [buy me a coffee on Ko-fi](https://ko-fi.com/mzm0102).
 <br>
-<!-- LAST_CHECKED_START -->Last checked: 2026-12-16<!-- LAST_CHECKED_END -->
+<!-- LAST_CHECKED_START -->Last checked: 2026-12-18<!-- LAST_CHECKED_END -->
